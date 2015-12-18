@@ -1,3 +1,1 @@
-Per una documentació sobre el bot, podeu visitar la seva pàgina web oficial: [http://granota.freeshells.org/](http://granota.freeshells.org/). Allà trobareu informació sobre el bot i indicacions per si voleu contactar amb nosaltres. Podeu trobar el bot al canal de freenode #Catbots. També trobareu més informació sobre com connectar-vos a la pàgina mencionada anteriorment. El Granota forma part del projecte [CatBots](http://catbots.webnode.cat/).
-
-**English:** There isn't any english documentation, but this is a bot written in python based on willie. He only speaks in catalan, so it's useless to have an english documentation. You can find the bot on #Catbots channel (irc.freenode.net).
+More information will be added here soon. Stay tuned!
