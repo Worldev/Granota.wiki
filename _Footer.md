@@ -1,1 +1,0 @@
-Vols col·laborar? Crea't un compte i comença! Si no saps com, utilitza el formulari de contacte de [CatBots](http://catbots.webnode.cat/contactans/)
