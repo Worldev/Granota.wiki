@@ -4,7 +4,7 @@ In this wiki you will find documentation about how to use the bot and develop it
 
 # Requeriments
 * Python 2.7 or higher. The bot will not work in Python 3.x
-* For other dependencies, see [[Download-and-installation-guide|this page]].
+* For other dependencies, see this page: [[Download and installation guide]].
 * It is tested on Linux, and probably works in Windows. OS X is not tested, but it should work as well.
 
 # Features
