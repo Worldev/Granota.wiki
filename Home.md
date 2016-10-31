@@ -4,10 +4,11 @@ In this wiki you will find documentation about how to use the bot and develop it
 
 # Requeriments
 * Python 2.7 or higher. The bot will not work in Python 3.x
+* For other dependencies, see [[Download-and-installation-guide|this page]].
 * It is tested on Linux, and probably works in Windows. OS X is not tested, but it should work as well.
 
 # Features
 * Easy-to-use help system.
 * Multilingual commands and responses.
-* Easy to extend it adding more modules.
+* Easy to extend it adding more modules (Python knowledge required).
 * Open-source and free to download.
