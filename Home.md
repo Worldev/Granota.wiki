@@ -1,4 +1,4 @@
-_Español: [[Página principal]]_
+_Español: [[Página principal]] - Català: [[Pàgina principal]]_
 
 Granota is a multilingual IRC bot written in Python based on the willie framework. Currently, it supports **English**, **Spanish** and **Catalan** languages. French is in the roadmap.
 
