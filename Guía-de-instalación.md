@@ -1,4 +1,4 @@
-_English: [[Download and installation guide]]_
+_English: [[Download and installation guide]] - Català: [[Guia d'instal·lació]]_
 
 Aquí aprenderás como descargar y configurar tu propio Granota. Para seguir esta guía, ya deberías tener instalado el Python 2.7 de [python.org](http://python.org) (si usas una distribución de Linux ya lo tienes instalado por defecto).
 
