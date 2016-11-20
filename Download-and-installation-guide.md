@@ -4,6 +4,8 @@ Here you will learn how to download and configure your own Granota. To follow th
 
 ## Other dependencies
 
+These dependencies are optional, but mandatory for specific modules to work:
+
 * [Google](https://pypi.python.org/pypi/google). Run `pip install google` on terminal to install it. It's necessary for the Google search module to work.
 * [wolframalpha](https://pypi.python.org/pypi/wolframalpha/3.0). Run `pip install wolframalpha` on terminal to install it. It's necessary for the Wolfram|Alpha module to work.
 
